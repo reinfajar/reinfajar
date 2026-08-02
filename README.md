@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**reinfajar/reinfajar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Tsani Muhammad Fajar**, you can call me **Fajar**
 
-Here are some ideas to get you started:
+Senior Frontend Engineer from Indonesia 🇮🇩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building scalable web applications with Vue, React and TypeScript.
+
+─────────────────────────────────────────────
+
+Frontend Engineer
+
+Vue • React • Nuxt • Next.js • TypeScript
+
+─────────────────────────────────────────────
