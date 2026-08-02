@@ -1,4 +1,5 @@
 <div align="center">
+
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxt,react,nextjs,pinia,redux,tailwind,bootstrap,graphql" />
 </p>
@@ -8,65 +9,58 @@
 </p>
 
 # Hi, I'm Tsani Muhammad Fajar 👋
-### You can call me Fajar 👋
-### Senior Frontend Engineer from Indonesia(🇮🇩)
+
+### You can call me Fajar
+
+### Senior Frontend Engineer from Indonesia 🇮🇩
 
 Passionate about building scalable, maintainable, and high-performance web applications.
 
-<br/>
+<br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tmfajar/)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=microsoftoutlook)](mailto:tsanimfajar@outlook.com)
 
----
+</div>
 
-# 💼 Experience
+## 💼 Experience
 
 **Senior Frontend Engineer**
 
-Over 5 years of experience building enterprise web applications for clients across Indonesia and Australia.
+Over **5+ years** of experience building enterprise web applications for clients across Indonesia and Australia.
 
-My work focuses on frontend architecture, reusable component systems, performance optimization, and delivering maintainable solutions using modern JavaScript and TypeScript ecosystems.
+My work focuses on:
 
----
+- Frontend architecture
+- Reusable component systems
+- Performance optimization
+- Maintainable codebases
+- Modern JavaScript & TypeScript ecosystems
 
-# 🚀 Tech Stack
+## 🚀 Tech Stack
 
-**Languages:** TypeScript, JavaScript, HTML5, CSS3
-<br/>
-**Frontend:** Vue.js, Nuxt, React, Next.js, Tailwind CSS, Bootstrap
-<br/>
-**State Management:** Pinia, Redux, Vuex
-<br/>
-**Backend & APIs:** Node.js, GraphQL, REST APIs
-<br/>
-**Database:** PostgreSQL, Firebase
-<br/>
-**Tools:** Git, GitHub, VS Code, npm, Yarn
+| Category | Technologies |
+|----------|--------------|
+| **Languages** | TypeScript, JavaScript, HTML5, CSS3 |
+| **Frontend** | Vue.js, Nuxt, React, Next.js, Tailwind CSS, Bootstrap |
+| **State Management** | Pinia, Redux, Vuex |
+| **Backend & APIs** | Node.js, GraphQL, REST APIs |
+| **Database** | PostgreSQL, Firebase |
+| **Tools** | Git, GitHub, GitLab, Bitbucket, VS Code, npm, Yarn |
 
----
+## 🌱 Currently Learning
 
-# 🌱 Currently Learning
+- Software Architecture
+- Software Requirements Engineering
+- Backend Development
+- System Design
+- Microservices
+- Cloud Infrastructure
+- AI-assisted Development
 
-Software Architecture
-<br/>
-Software Requirement
-<br/>
-Backend Development
-<br/>
-System Design
-<br/>
-Microservices
-<br/>
-Cloud Infrastructure
-<br/>
-AI-assisted Development
+<div align="center">
 
----
-
-# 📫 Let's Connect
-
-<p>
+<h3> 📫 Let's Connect </h3>
 
 <a href="https://www.linkedin.com/in/tmfajar/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -80,10 +74,8 @@ AI-assisted Development
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
+<br><br>
 
----
-
-Happy coding! 👋
+_Open to collaboration, knowledge sharing, and building great software._
 
 </div>
